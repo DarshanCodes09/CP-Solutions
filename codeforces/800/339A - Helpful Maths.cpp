@@ -2,24 +2,24 @@
 using namespace std;
 
 int main() {
-    string s;
-    cin >> s;
+    string n;
+    cin >> n;
 
-    vector<char> v;
+    string ans = "";
 
-    for (int i = 0; i < s.size(); i++) {
-        if (s[i] != '+') {
-            v.push_back(s[i]);
+    for (int i = 0; i < n.size(); i++) {
+        if (n[i] != '+') {
+            ans += n[i];
         }
     }
 
-    sort(v.begin(), v.end());
+    sort(ans.begin(), ans.end());
 
-    for (int i = 0; i < v.size(); i++) {
+    for (int i = 0; i < ans.size(); i++) {
         if (i != 0) {
             cout << "+";
         }
-        cout << v[i];
+        cout << ans[i];
     }
 
     return 0;
