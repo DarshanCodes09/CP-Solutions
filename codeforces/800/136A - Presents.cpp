@@ -1,4 +1,3 @@
-
 #include <bits/stdc++.h>
 using namespace std;
 
@@ -6,16 +5,15 @@ int main() {
     int n;
     cin >> n;
 
-    int p[101];
+    int p[n + 1], ans[n + 1];
 
     for (int i = 1; i <= n; i++) {
-        int x;
-        cin >> x;
-        p[x] = i;
+        cin >> p[i];
+        ans[p[i]] = i;
     }
 
     for (int i = 1; i <= n; i++) {
-        cout << p[i] << " ";
+        cout << ans[i] << " ";
     }
 
     return 0;
